@@ -3,4 +3,47 @@
     padding: 0;
     box-sizing: border-box;
     outline: 1px solid red;
+    font-family: "Roboto", sans-serif;
+}
+
+.hero-section, footer {
+    background-color: #1F2937;
+    color: #F9FAF8;
+}
+
+.hero-section-header-logo {
+    font-size: 24px;
+}
+
+.hero-section-main-left h1 {
+    font-size: 48px;
+    font-weight: 900;
+}
+
+.hero-section-main-left p {
+    font-size: 18px;
+    color: #E5E7EB;
+}
+
+.hero-section-main-left button,
+ .cta-box {
+    background-color: #3882F6;
+}
+
+.cards-section-top h2 {
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 900;
+}
+
+.quotation {
+    background-color: #E5E7EB;
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 300;
+    font-style: italic;
+}
+
+.quotation-section {
+    background-color: #E5E7EB;
 }
